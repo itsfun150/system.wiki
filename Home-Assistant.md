@@ -1,6 +1,6 @@
 Funktionalitet i Home Assistant just nu.
 
-* Belysning
+* [Belysning](https://github.com/itsfun150/system/wiki/Belysning)
 * Matsedel skolan
 * Postutdelning datum
 * Sophämtning Datum
