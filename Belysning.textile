@@ -1,0 +1,50 @@
+**En del entiteter som inte blir en "light" native konverteras i lights.yaml:**
+
+- platform: switch
+  name: Fönsterlampa kök vägen
+  entity_id: switch.fonsterlampa_vagen
+- platform: switch
+  name: Fönsterlampa kök gården
+  entity_id: switch.fonsterlampa_garden
+- platform: switch
+  name: Fönsterlampa lillrummet
+  entity_id: switch.ac_39df3fe_14
+- platform: switch
+  name: Backlight vardagsrum
+  entity_id: switch.ac_18184a6_12
+- platform: switch
+  name: Taklampa vardagsrum
+  entity_id: switch.ac_18184a6_11
+- platform: switch
+  name: Läslampa vardagsrum
+  entity_id: switch.ac_39df3fe_16
+- platform: switch
+  name: Fönsterlampan Eriks rum
+  entity_id: switch.ac_1215352_16
+- platform: switch
+  name: Taklampa sovrum
+  entity_id: switch.ac_155c3fa_1
+- platform: switch
+  name: Taklampa kök
+  entity_id: switch.taklampa
+- platform: switch
+  name: Bordslampa kök
+  entity_id: switch.ac_0114dbe_1
+- platform: switch
+  name: Taklampa hall
+  entity_id: switch.taklampa_hall
+
+**#Även en belysningsgrupp**
+- platform: group`
+  name: Fönsterlampor mellanvåningen`
+  entities:`
+  - light.fonsterlampa_kok_garden`
+  - light.fonsterlampa_kok_vagen`
+  - light.fonsterlampa_lillrummet_2`
+  - light.sonoff_01minizb_light`
+- platform: switch`
+  name: Erik nattbelysning`
+  entity_id: switch.fonsterlampa_hall_uppe`
+- platform: switch`
+  name: Ljuskrona trapp uppe`
+  entity_id: switch.shelly1pmmini_348518df2f78_switch_0`
